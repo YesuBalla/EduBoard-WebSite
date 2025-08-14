@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduBoard – Student Progress Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://kit.fontawesome.com/741273d7e3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <div class="brand">
+        <span class="brand__logo"><i class="fa-solid fa-graduation-cap fa-2x"></i></span>
+        <span class="brand__name">EduBoard</span>
+      </div>
+      <ul class="nav">
+        <li><a class="nav__link is-active" href="#">Dashboard</a></li>
+        <li><a class="nav__link" href="#subjects">Subjects</a></li>
+        <li><a class="nav__link" href="#attendance">Attendance</a></li>
+        <li><a class="nav__link" href="#profile">Profile</a></li>
+        <li><a class="nav__link" href="#settings">Settings</a></li>
+      </ul>
+      <div class="sidebar__foot">v1.0 • EduBoard</div>
+    </nav>
+
+    <!-- Main Panel -->
+    <div class="panel">
+      <!-- Topbar -->
+      <header class="topbar">
+        <h1 class="topbar__title"><a class="nav__link" href="#">Student Dashboard</a></h1>
+        <div class="app-logo">
+          <span class="brand__logo"><i class="fa-solid fa-graduation-cap fa-2x"></i></span>
+          <span class="brand__name">EduBoard</span>
+        </div>
+        <div class="topbar__right">
+          <button class="icon-btn" aria-label="Notifications"><i class="fa-solid fa-bell fa-lg"></i></button>
+          <div class="profile-chip">
+            <div class="avatar">BY</div>
+            <div class="profile-chip__meta">
+              <span class="profile-chip__name">Yesu Balla</span>
+              <span class="profile-chip__role">BSc • Computer Science</span>
+            </div>
+          </div>
+          <button class="hamburger menu-toggle" id="hamburgerBtn" aria-label="Menu">
+            <i class="fa-solid fa-bars fa-lg"></i>
+          </button>
+          <div class="menu" id="menu">
+            <div class="profile-chip-small">
+              <div class="profile-chip__meta">
+                <span class="profile-chip__name">Yesu Balla</span>
+                <span class="profile-chip__role">BSc • Computer Science</span>
+              </div>
+            </div>
+            <a href="#dashboard">📊 Dashboard</a>
+            <a href="#subjects">📚 Subjects</a>
+            <a href="#attendance">🗓 Attendance</a>
+            <a href="#profile">👤 Profile</a>
+            <a href="#settings">⚙ Settings</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Scrollable area -->
+      <div class="scroll-area">
+
+        <!-- Content -->
+        <main class="content">
+          <!-- Overview -->
+          <section id="attendance" class="section">
+            <h2 class="section__title">Overview</h2>
+            <div class="card-grid">
+              <article class="card stat-card">
+                <h3 class="stat-card__label">GPA</h3>
+                <div class="stat-card__value">8.7</div>
+                <p class="stat-card__hint">Current semester</p>
+              </article>
+              <article class="card stat-card">
+                <h3 class="stat-card__label">Attendance</h3>
+                <div class="stat-card__value">92%</div>
+                <p class="stat-card__hint">Across all subjects</p>
+              </article>
+              <article class="card stat-card">
+                <h3 class="stat-card__label">Assignments Due</h3>
+                <div class="stat-card__value">3</div>
+                <p class="stat-card__hint">Next 7 days</p>
+              </article>
+              <article class="card stat-card">
+                <h3 class="stat-card__label">Total Credits</h3>
+                <div class="stat-card__value">22</div>
+                <p class="stat-card__hint">This semester</p>
+              </article>
+            </div>
+          </section>
+
+          <!-- Progress Table -->
+          <section id="subjects" class="section">
+            <h2 class="section__title">Subject Progress</h2>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>Completion</th>
+                  <th>Grade</th>
+                  <th>Attendance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Linear Algebra</td>
+                  <td>
+                    <div class="progress">
+                      <div class="progress__bar" style="width:85%"></div>
+                    </div>
+                    85%
+                  </td>
+                  <td>A</td>
+                  <td>96%</td>
+                </tr>
+                <tr>
+                  <td>Probability & Statistics</td>
+                  <td>
+                    <div class="progress">
+                      <div class="progress__bar" style="width:78%"></div>
+                    </div>
+                    78%
+                  </td>
+                  <td>A-</td>
+                  <td>94%</td>
+                </tr>
+                <tr>
+                  <td>Numerical Methods</td>
+                  <td>
+                    <div class="progress">
+                      <div class="progress__bar" style="width:72%"></div>
+                    </div>
+                    72%
+                  </td>
+                  <td>B+</td>
+                  <td>89%</td>
+                </tr>
+                <tr>
+                  <td>Computer Programming</td>
+                  <td>
+                    <div class="progress">
+                      <div class="progress__bar" style="width:90%"></div>
+                    </div>
+                    90%
+                  </td>
+                  <td>A</td>
+                  <td>97%</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <!-- Deadlines -->
+          <section class="section">
+            <h2 class="section__title">Upcoming Deadlines</h2>
+            <ul class="deadline-list">
+              <li class="deadline">
+                <div class="date-badge">
+                  <span class="date-badge__day">14</span>
+                  <span class="date-badge__mon">AUG</span>
+                </div>
+                <div>
+                  <h3>Linear Algebra Assignment</h3>
+                  <p>Submit solutions for vector space and eigenvalue problems.</p>
+                </div>
+                <span class="badge badge--warn">Due soon</span>
+              </li>
+              <li class="deadline">
+                <div class="date-badge">
+                  <span class="date-badge__day">18</span>
+                  <span class="date-badge__mon">AUG</span>
+                </div>
+                <div>
+                  <h3>Probability & Statistics Project</h3>
+                  <p>Perform hypothesis testing and prepare data analysis report.</p>
+                </div>
+                <span class="badge">Group</span>
+              </li>
+              <li class="deadline">
+                <div class="date-badge">
+                  <span class="date-badge__day">22</span>
+                  <span class="date-badge__mon">AUG</span>
+                </div>
+                <div>
+                  <h3>Numerical Methods Lab Work</h3>
+                  <p>Implement Newton-Raphson and Gauss-Seidel methods in Python.</p>
+                </div>
+                <span class="badge badge--info">Homework</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Profile -->
+          <section id="profile" class="section">
+            <h2 class="section__title">Student Profile</h2>
+            <div class="profile-card">
+              <div class="avatar avatar--lg">BY</div>
+              <dl>
+                <div>
+                  <dt>Name</dt>
+                  <dd>Yesu Balla</dd>
+                </div>
+                <div>
+                  <dt>Roll No</dt>
+                  <dd>21BSC034</dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd>yesushakir@gmail.com</dd>
+                </div>
+                <div>
+                  <dt>College</dt>
+                  <dd>Samhitha Degree and PG College</dd>
+                </div>
+                <div>
+                  <dt>Department</dt>
+                  <dd>Bachelor of Science in Mathematics, Statistics, and Computer Science</dd>
+                </div>
+              </dl>
+            </div>
+          </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+          <small>&copy; 2025 EduBoard • v1.0</small>
+        </footer>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const menu = document.getElementById('menu');
+
+    hamburgerBtn.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!hamburgerBtn.contains(e.target) && !menu.contains(e.target)) {
+        menu.classList.remove('active');
+      }
+    });
+  </script>
+</body>
+
+</html>
